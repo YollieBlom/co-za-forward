@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>The Runners Playground</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://runnersplayground.com/">
+  <!-- Backup for browsers with JavaScript off: goes to the home page -->
+  <meta http-equiv="refresh" content="0; url=https://runnersplayground.com/">
+  <script>
+    // Sends visitors to the same page on the .com, keeping the rest of the link
+    // (e.g. runnersplayground.co.za/quest.html -> runnersplayground.com/quest.html)
+    location.replace("https://runnersplayground.com" + location.pathname + location.search + location.hash);
+  </script>
+  <style>
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+           background: #0F2236; color: #fff; font-family: system-ui, sans-serif; text-align: center; }
+    a { color: #FFD23F; font-weight: 700; }
+    .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin: 0 4px; }
+  </style>
+</head>
+<body>
+  <div>
+    <p>
+      <span class="dot" style="background:#2EC4B6"></span>
+      <span class="dot" style="background:#FFD23F"></span>
+      <span class="dot" style="background:#FF5C8A"></span>
+    </p>
+    <p>Running you over to <a href="https://runnersplayground.com/">runnersplayground.com</a>…</p>
+  </div>
+</body>
+</html>
